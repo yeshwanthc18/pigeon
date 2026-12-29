@@ -390,9 +390,7 @@ export const certifications = [
   'ISO 9001 Quality Management',
   'ISO 45001 Occupational health and safety',
   "ICV In-Country Value certification, Qatar",
-  'OHSAS 18001 Health & Safety',
-  'SC Approved Security Services',
-  'Qatar Energy Approved HSE',
+
 ];
 
 export const heroImage =

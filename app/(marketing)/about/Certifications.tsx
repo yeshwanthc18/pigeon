@@ -25,15 +25,7 @@ const CERTIFICATE_DOCUMENTS: CertificateDocuments = {
   [certifications[2]]: {
     image: "/images/certificates/icv.jpg",
   },
-  [certifications[3]]: {
-    image: "/images/certificates/ohsas-18001.jpg",
-  },
-  [certifications[4]]: {
-    image: "/images/certificates/sc-security.jpg",
-  },
-  [certifications[5]]: {
-    image: "/images/certificates/qatar-energy.jpg",
-  },
+
 };
 
 const CONFIG = {
@@ -60,13 +52,7 @@ const certificationGroups = [
     icon: FileCheck2,
     items: certifications.slice(2, 4),
   },
-  {
-    label: "Safety",
-    title: "Safety in every operation",
-    description: "A focus on safe working practices, workforce awareness and responsible project execution.",
-    icon: BadgeCheck,
-    items: certifications.slice(4),
-  },
+
 ];
 
 type Rect = { top: number; left: number; width: number; height: number };

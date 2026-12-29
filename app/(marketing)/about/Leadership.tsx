@@ -779,12 +779,7 @@ export default function ManagementTeam({
           )}
         </section>
 
-        {/* Closing */}
-        <div className="mt-16 border-t border-[#101914]/10 pt-7">
-          <p className="text-center font-display text-lg tracking-[-0.02em] text-[#101914]/60 sm:text-xl">
-            Together, we make every project possible.
-          </p>
-        </div>
+    
       </div>
     </section>
   );
