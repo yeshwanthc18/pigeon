@@ -105,7 +105,7 @@ export const eventManagementContent = {
     title: "Event Management",
     subtitle: "Coordinated people and services for corporate, sporting and community events across Qatar.",
     breadcrumb: "Services",
-    bgImage: "/videos/events.mp4",
+    bgImage: "/videos/Technical.mp4",
   },
   navigationLabel: "Explore this division",
   navigation: [

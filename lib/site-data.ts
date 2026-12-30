@@ -287,7 +287,7 @@ export const milestones = [
       "Contributed to the Lusail Expressway project with Hyundai.",
       "Received a letter of appreciation from Lusail Real Estate Development Company (LREDC) for excellent compliance and accommodation standards, achieving 91% compliance."
     ],
-    image: "/images/timeline/2011 - Raslaffan Emergency & Safety College.webp",
+    image: "/images/timeline/2014.jpg",
     imageAlt: "Major infrastructure and construction developments in Qatar",
   },
   {
@@ -345,7 +345,7 @@ export const milestones = [
       "Introduced a refreshed brand identity.",
       "Reaffirmed the commitment to 'Empowering People. Delivering Excellence.'"
     ],
-    image: "/images/06.png",
+    image: "/images/about.jpeg",
     imageAlt: "Pigeon Engineering's renewed vision and brand identity",
   },
 ];

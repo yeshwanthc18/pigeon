@@ -30,7 +30,7 @@ import LatestNews from "@/components/home/LatestNews";
 import WhyPigeon from "@/components/home/WhyPigeon";
 import ClientsSection from "@/components/home/Clients";
 import PigeonOrbit from "@/components/home/PigeonOrbit";
-import PigeonOrbitSection from "@/components/home/PigeonOrbitSection";
+import WorkersWelfareSection from "@/components/home/WorkersWelfareSection";
 
 export default function Home() {
   return (
@@ -49,6 +49,7 @@ export default function Home() {
         showTracks={true}
       />
       {/* <PigeonOrbitSection /> */}
+      <WorkersWelfareSection />
       <ServicesSection />
       <DifferenceSection />
       <ClientsSection />

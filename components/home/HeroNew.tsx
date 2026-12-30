@@ -609,7 +609,7 @@ export default function Hero({ heroImage }: HeroProps) {
             >
               <Link
                 href="/contact"
-                className="group inline-flex min-h-12 items-center gap-5 bg-[#8A1538] px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-[#A52A4D]"
+                className="group inline-flex min-h-12 items-center rounded-lg gap-5 bg-[#8A1538] px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-[#A52A4D]"
               >
                 Request manpower
                 <ArrowUpRight
@@ -619,7 +619,7 @@ export default function Hero({ heroImage }: HeroProps) {
               </Link>
               <Link
                 href="/job-portal"
-                className="group inline-flex min-h-12 items-center gap-5 border border-white/60 bg-black/10 px-6 py-3 text-sm font-medium text-white backdrop-blur-sm transition-colors hover:bg-white/15"
+                className="group inline-flex min-h-12  rounded-lg items-center gap-5 border border-white/60 bg-black/10 px-6 py-3 text-sm font-medium text-white backdrop-blur-sm transition-colors hover:bg-white/15"
               >
                 Find a job
                 <ArrowRight

@@ -173,7 +173,7 @@ export default function Hero({ heroImage }: HeroProps) {
           >
             <Link
               href="/contact"
-              className="group inline-flex h-[54px] items-center justify-center gap-8 bg-[#8A1538] px-7 text-sm font-medium text-white transition-colors duration-300 hover:bg-[#A52A4D] sm:px-8"
+              className="group inline-flex h-[54px] items-center rounded-lg justify-center gap-8 bg-[#8A1538] px-7 text-sm font-medium text-white transition-colors duration-300 hover:bg-[#A52A4D] sm:px-8"
             >
               Request manpower
               <ArrowUpRight
